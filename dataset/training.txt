@@ -1,0 +1,24 @@
+
+Artificial intelligence is changing technology.
+
+Machine learning helps computers learn from data.
+
+Deep learning uses artificial neural networks.
+
+Python is a popular programming language.
+
+A neural network contains multiple layers.
+
+A transformer is a neural network architecture.
+
+Large language models predict the next token.
+
+GPT stands for Generative Pre-trained Transformer.
+
+Natural language processing helps computers work with text.
+
+Laravel is a PHP framework.
+
+React is a JavaScript library.
+
+Programming helps us solve problems.
