@@ -11,8 +11,8 @@ from src.model import GPTLanguageModel
 # Configuration
 # -------------------------
 
-BATCH_SIZE = 32
-BLOCK_SIZE = 64
+BATCH_SIZE = 4
+BLOCK_SIZE = 16
 
 MAX_ITERS = 3000
 EVAL_INTERVAL = 300
